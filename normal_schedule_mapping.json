@@ -1,0 +1,9 @@
+{
+  "mon": "scheds/m_f.json",
+  "tue": "scheds/m_f.json",
+  "wed": "scheds/m_f.json",
+  "thu": "scheds/m_f.json",
+  "fri": "scheds/m_f.json",
+  "sat": "scheds/m_f.json",
+  "sun": "scheds/m_f.json"
+}
