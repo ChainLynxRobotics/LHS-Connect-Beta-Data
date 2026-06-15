@@ -1,0 +1,61 @@
+{
+  "scheduleId": "m_f",
+  "name": "Monday & Friday",
+  "description": "50-55 Minute Classes",
+  "periods": [
+    {
+      "periodName": "First Bell",
+      "startTime": "08:00",
+      "endTime": "08:05",
+      "isBold": false
+    },
+    {
+      "periodName": "Period 1",
+      "startTime": "08:05",
+      "endTime": "08:50",
+      "isBold": true
+    },
+    {
+      "periodName": "Period 2",
+      "startTime": "08:55",
+      "endTime": "09:40",
+      "isBold": true
+    },
+    {
+      "periodName": "Nutrition Break",
+      "startTime": "09:40",
+      "endTime": "09:55",
+      "isBold": false
+    },
+    {
+      "periodName": "Period 3",
+      "startTime": "09:55",
+      "endTime": "10:40",
+      "isBold": true
+    },
+    {
+      "periodName": "Period 4",
+      "startTime": "10:45",
+      "endTime": "11:30",
+      "isBold": true
+    },
+    {
+      "periodName": "Lunch",
+      "startTime": "11:30",
+      "endTime": "12:15",
+      "isBold": false
+    },
+    {
+      "periodName": "Period 5",
+      "startTime": "12:15",
+      "endTime": "13:00",
+      "isBold": true
+    },
+    {
+      "periodName": "Period 6",
+      "startTime": "13:05",
+      "endTime": "13:50",
+      "isBold": true
+    }
+  ]
+}
